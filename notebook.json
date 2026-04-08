@@ -1,0 +1,21 @@
+{
+  "name": "The Growth Hacker s Journal",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "growth",
+  "type": "knowledge-notebook",
+  "description": "Growth tactics, experiments, and rapid scaling insights",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "growth",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
